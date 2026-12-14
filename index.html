@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b6e4f">
+  <title>Duhahirane E-Market</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="nav-shell">
+      <a class="brand" href="#" aria-label="Duhahirane home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M24 6 38 14v11c0 8.7-5.8 14.7-14 17-8.2-2.3-14-8.3-14-17V14l14-8Z" fill="currentColor"/><path d="M15 25c4-1 7-3 9-9 2 6 5 8 9 9-3 1-5 3-7 7-2-4-5-6-11-7Z" fill="#fff"/></svg>
+        </span>
+        <span>Duhahirane<span>E-Market</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="active" href="#market" data-i18n="marketplace">Marketplace</a>
+        <a href="#about" data-i18n="about_us">About us</a>
+        <a href="#how" data-i18n="how_it_works">How it works</a>
+        <a href="#districts" data-i18n="explore_districts">Explore districts</a>
+        <a href="#feedback" data-i18n="feedback">Feedback</a>
+      </nav>
+
+      <div class="nav-actions">
+        <label class="language-switch" aria-label="Change language">
+          <select id="languageSelect">
+            <option value="eng">ENG</option>
+            <option value="kiny">KINY</option>
+          </select>
+        </label>
+        <button class="text-btn" data-open="login" data-i18n="login">Log in</button>
+        <button class="primary-btn" data-open="register" data-i18n="join">Join now</button>
+      </div>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="market">
+      <div class="hero-pattern"></div>
+      <div class="hero-content">
+        <div class="eyebrow" data-i18n="eyebrow">Rwanda's trusted local marketplace</div>
+        <h1 data-i18n="hero_title">Buy local.<br><span>Sell with confidence.</span></h1>
+        <p data-i18n="hero_description">Discover real products from nearby sellers — clear prices, direct conversations, and no buyer commission.</p>
+
+        <form class="search-box" id="searchForm">
+          <label class="search-field">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+            <input id="searchInput" type="search" placeholder="Search products, categories or sellers">
+          </label>
+          <label class="district-field">
+            <svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>
+            <select id="heroDistrict" aria-label="Choose district">
+              <option value="" data-i18n="all_districts">All districts</option>
+            </select>
+          </label>
+          <button type="submit" data-i18n="search">Search</button>
+        </form>
+
+        <div class="hero-proof">
+          <div><strong data-i18n="preview">Marketplace</strong><span data-i18n="preview_desc">Buy and sell across Rwanda</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-photo">
+          <img src="https://images.unsplash.com/photo-1543168256-418811576931?auto=format&fit=crop&w=1000&q=85" alt="">
+        </div>
+        <div class="floating-card product-float">
+          <span class="float-icon">✓</span>
+          <div><strong data-i18n="direct_contact">Direct contact</strong><span data-i18n="direct_contact_desc">Connect through the seller</span></div>
+        </div>
+        <div class="floating-card price-float">
+          <span data-i18n="featured">Featured deal</span>
+          <strong data-i18n="fresh_produce">Fresh produce</strong>
+          <div><span data-i18n="from">from</span> <b>1,500 RWF</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories" aria-label="Product categories">
+      <div class="section-shell category-row">
+        <button class="category active" data-category="All"><span class="category-icon">▦</span><span data-i18n="cat_all">All</span></button>
+        <button class="category" data-category="Electronics"><span class="category-icon">◉</span><span data-i18n="cat_electronics">Electronics</span></button>
+        <button class="category" data-category="Fashion"><span class="category-icon">♛</span><span data-i18n="cat_fashion">Fashion</span></button>
+        <button class="category" data-category="Home"><span class="category-icon">⌂</span><span data-i18n="cat_home">Home & Living</span></button>
+        <button class="category" data-category="Vehicles"><span class="category-icon">◆</span><span data-i18n="cat_vehicles">Vehicles</span></button>
+        <button class="category" data-category="Food"><span class="category-icon">●</span><span data-i18n="cat_food">Food & Produce</span></button>
+        <button class="category" data-category="Jobs"><span class="category-icon">✦</span><span data-i18n="cat_jobs">Jobs & Services</span></button>
+      </div>
+    </section>
+
+    <section class="products-section section-shell">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker" data-i18n="fresh_listings">Fresh listings</span>
+          <h2 data-i18n="popular_near">Popular near you</h2>
+        </div>
+        <button class="outline-btn" id="viewAll"><span data-i18n="view_all">View all products</span> <span>→</span></button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="district-section" id="districts">
+      <div class="section-shell">
+        <div class="district-heading">
+          <div>
+            <span class="section-kicker" data-i18n="explore_rwanda">Explore Rwanda</span>
+            <h2 data-i18n="shop_district">Shop by district</h2>
+          </div>
+          <p>Find trusted sellers and products from every corner of the country.</p>
+        </div>
+        <div class="district-grid" id="districtGrid"></div>
+      </div>
+    </section>
+
+    <section class="how-section section-shell" id="how">
+      <div class="how-copy">
+        <span class="section-kicker" data-i18n="simple_transparent">Simple & transparent</span>
+        <h2 data-i18n="three_steps">From listing to sale in three steps</h2>
+        <p data-i18n="how_description">Duhahirane makes local trade easier for buyers and sellers across Rwanda. Every product is uploaded directly by its seller, who provides the price, details, photos, location, and contact information. Duhahirane is a marketplace that connects buyers and sellers directly — it does not sell the products.</p>
+        <button class="primary-btn" data-open="register" data-i18n="start_selling">Start selling</button>
+      </div>
+      <div class="steps">
+        <article><span>01</span><div><h3>Create your account</h3><p>Join as a buyer or seller in just a few minutes.</p></div></article>
+        <article><span>02</span><div><h3>Post or find a product</h3><p>Sellers upload products for free. Buyers browse for free.</p></div></article>
+        <article><span>03</span><div><h3>Chat and meet safely</h3><p>Contact directly, agree on price, and arrange a secure pickup.</p></div></article>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="section-shell">
+        <div class="about-heading">
+          <span class="section-kicker" data-i18n="about_kicker">About Duhahirane</span>
+          <h2 data-i18n="about_title">A trusted marketplace built for Rwanda</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-card">
+            <span class="about-icon">◉</span>
+            <h3 data-i18n="market_description_title">What is Duhahirane E-Market?</h3>
+            <p data-i18n="market_description">Duhahirane E-Market is an online marketplace that helps buyers and sellers across Rwanda discover products, compare clear prices, and communicate directly. It reduces travel costs, expands local market reach, and makes trading more convenient.</p>
+          </article>
+
+          <article class="about-card">
+            <span class="about-icon">◆</span>
+            <h3 data-i18n="what_we_do_title">What we do</h3>
+            <p data-i18n="what_we_do">We provide a simple digital platform where independent sellers upload their own products and buyers search by category or district. We connect both sides so they can agree on prices and arrange safe transactions directly.</p>
+          </article>
+
+          <article class="about-card">
+            <span class="about-icon">✦</span>
+            <h3 data-i18n="mission_title">Our mission</h3>
+            <p data-i18n="mission">To make local buying and selling accessible, transparent, and trustworthy across all 30 districts of Rwanda, while giving sellers a fair way to reach more customers without sales commission fees.</p>
+          </article>
+
+          <article class="about-card">
+            <span class="about-icon">▦</span>
+            <h3 data-i18n="services_title">Services we provide</h3>
+            <p data-i18n="services">Free buyer accounts, seller registration, product listings, district-based searching, category browsing, seller profiles, product descriptions and direct buyer-seller communication. Listing a product is currently free, with no commission on completed sales.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="feedback-section" id="feedback">
+      <div class="section-shell feedback-shell">
+        <div class="feedback-copy">
+          <span class="section-kicker" data-i18n="feedback_kicker">Help us improve</span>
+          <h2 data-i18n="feedback_title">Share a problem or new idea</h2>
+          <p data-i18n="feedback_description">Tell us what is difficult, what is missing, or how Duhahirane E-Market could serve buyers and sellers better.</p>
+          <div class="feedback-benefits">
+            <span><b>01</b><strong data-i18n="feedback_fast">Fast review</strong></span>
+            <span><b>02</b><strong data-i18n="feedback_private">Private submission</strong></span>
+            <span><b>03</b><strong data-i18n="feedback_better">Better experience</strong></span>
+          </div>
+        </div>
+        <form class="feedback-form" id="feedbackForm">
+          <div class="feedback-form-grid">
+            <label><span data-i18n="feedback_name">Your name</span><input name="name" type="text" placeholder="Optional"></label>
+            <label><span data-i18n="feedback_phone">Phone number</span><input name="phone" type="tel" placeholder="07XXXXXXXX"></label>
+          </div>
+          <label><span data-i18n="feedback_type">Message type</span>
+            <select name="type">
+              <option value="problem" data-i18n="feedback_problem">Report a problem</option>
+              <option value="idea" data-i18n="feedback_idea">Suggest an idea</option>
+              <option value="question" data-i18n="feedback_question">Ask a question</option>
+            </select>
+          </label>
+          <label><span data-i18n="feedback_message">Your message</span><textarea name="message" required minlength="10" placeholder="Describe your problem or idea..."></textarea></label>
+          <button class="form-submit" type="submit" data-i18n="feedback_submit">Send feedback</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="sell-banner section-shell">
+      <div>
+        <span>For sellers</span>
+        <h2>Reach customers in every district</h2>
+        <p>Upload and list products for free. No sales commission.</p>
+      </div>
+      <button class="light-btn" data-open="upload">Upload a product <span>→</span></button>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-shell">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="#">
+          <span class="brand-mark"><svg viewBox="0 0 48 48"><path d="M24 6 38 14v11c0 8.7-5.8 14.7-14 17-8.2-2.3-14-8.3-14-17V14l14-8Z" fill="currentColor"/><path d="M15 25c4-1 7-3 9-9 2 6 5 8 9 9-3 1-5 3-7 7-2-4-5-6-11-7Z" fill="#fff"/></svg></span>
+          <span>Duhahirane<span>E-Market</span></span>
+        </a>
+        <p>A simpler, safer way to buy and sell locally across Rwanda.</p>
+      </div>
+      <div class="footer-links"><h3 data-i18n="marketplace">Marketplace</h3><a href="#market" data-i18n="browse_products">Browse products</a><a href="#districts" data-i18n="explore_districts">Explore districts</a><a href="#about" data-i18n="about_us">About us</a><a href="#how" data-i18n="how_it_works">How it works</a><a href="#feedback" data-i18n="feedback">Feedback</a><button data-open="upload" data-i18n="sell_on">Sell on Duhahirane</button></div>
+      <div class="footer-links footer-contact"><h3 data-i18n="contact">Contact</h3>
+        <a href="tel:+250790688113"><span class="app-icon phone-icon" aria-hidden="true">☎</span><span>0790688113</span></a>
+        <a href="tel:+250798040935"><span class="app-icon phone-icon" aria-hidden="true">☎</span><span>0798040935</span></a>
+        <a href="https://wa.me/250790688113" target="_blank" rel="noopener"><span class="app-icon whatsapp-icon" aria-hidden="true">W</span><span>0790688113</span></a>
+      </div>
+      <div class="footer-links footer-social"><h3 data-i18n="follow_us">Follow us</h3>
+        <a href="https://instagram.com/jeandedieu_official" target="_blank" rel="noopener"><span class="app-icon instagram-icon" aria-hidden="true">◎</span><span>@jeandedieu_official</span></a>
+        <a href="https://x.com/syzygy250" target="_blank" rel="noopener"><span class="app-icon x-icon" aria-hidden="true">X</span><span>@syzygy250</span></a>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Duhahirane E-Market. All rights reserved.</span><div><a href="#">Privacy</a><a href="#">Terms</a></div></div>
+  </footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
